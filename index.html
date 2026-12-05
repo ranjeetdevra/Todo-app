@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="todo.js" defer></script>
+    <link rel="stylesheet" href="todo.css" > 
+</head>
+<body>
+    <div class="navBar">
+    <h1 id="head">My Workspace</h1>
+    
+    </div>
+    <button class="mode"> MODE </button>
+    <div id="main-container">
+        <div class="left-section">
+    <div id="todo">
+    <input id="taskInput" placeholder="Enter Task">
+    <button id="addbtn">Add</button>
+    </div>
+     <ul id="list"></ul>
+    </div>
+     
+    
+   
+    <div  class="right-section">
+    <h3>Task Summary</h3>
+    <p>Total Completed Tasks: <span id="total" >0</span></p>
+    <P>Remaining: <span id="remaining"></span></P>
+    <button id="showTbtn">Completed Tasks</button>
+    <button id="importBtn">Import Sample Tasks</button>
+    <ol id="taskLists" class="hidden"></ol>
+        
+    </div>
+    </div>
+    
+
+</body>
+</html>
