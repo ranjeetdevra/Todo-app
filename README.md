@@ -5,7 +5,7 @@ A To-Do app built with HTML , CSS and JavaScript.
 - sample task using API
 - mobile view 
 - (task add,delete , save, complete and import tasks and also have mode button.
-- 
+
 ## built with
 - HTML , CSS , JavaScript
 
